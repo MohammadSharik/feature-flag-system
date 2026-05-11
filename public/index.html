@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Feature Flag System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Feature Flag System</h1>
+        <h2>Login</h2>
+
+    <input type="text" id="username" placeholder="Enter username">
+
+    <input type="password" id="password" placeholder="Enter password">
+
+    <button onclick="loginUser()">
+        Login
+    </button>
+
+    <hr>
+    <div id="featureControls">
+
+        <input type="text" id="featureName" placeholder="Enter feature name">
+
+        <button onclick="addFeature()">
+            Add Feature
+        </button>
+
+        <div id="featureList"></div>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
